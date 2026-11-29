@@ -13,7 +13,8 @@
     "startIoAppId": "210303275",
     "unityGameId": "800459082",
     "unityBannerId": "BP_Banner_Android",
-    "unityInterstitialId": "BP_Interstitial_Android"
+    "unityInterstitialId": "BP_Interstitial_Android",
+    "testMode": false
   },
   "appUpdate": {
     "minVersion": "1.0",
