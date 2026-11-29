@@ -10,7 +10,10 @@
     "bannerId": "",
     "interstitialId": "",
     "rewardedId": "",
-    "startIoAppId": "210303275"
+    "startIoAppId": "210303275",
+    "unityGameId": "800459082",
+    "unityBannerId": "BP_Banner_Android",
+    "unityInterstitialId": "BP_Interstitial_Android"
   },
   "appUpdate": {
     "minVersion": "1.0",
