@@ -21,7 +21,7 @@
     "latestVersion": "1.2.0",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
     "message": "تحديث أمني شامل: تشفير وتعمية الأكواد، حماية التطبيق ضد التعديل والنسخ المزيفة، وتحسين الأداء العام",
-    "forceUpdate": false,
+    "forceUpdate": true,
     "releaseNotes": "تحديث أمني شامل: تشفير وتعمية الأكواد، حماية التطبيق ضد التعديل والنسخ المزيفة، وتحسين الأداء العام",
     "downloadUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk"
   },
