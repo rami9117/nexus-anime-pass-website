@@ -18,11 +18,11 @@
   },
   "appUpdate": {
     "minVersion": "1.0",
-    "latestVersion": "1.1.0",
+    "latestVersion": "1.2.0",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
-    "message": "تحسين سرعة التحميل المتوازي، دعم طابور تحميل جميع الحلقات، وتفعيل إشعارات التحديث التلقائي",
+    "message": "تحديث أمني شامل: تشفير وتعمية الأكواد، حماية التطبيق ضد التعديل والنسخ المزيفة، وتحسين الأداء العام",
     "forceUpdate": false,
-    "releaseNotes": "تحسين سرعة التحميل المتوازي، دعم طابور تحميل جميع الحلقات، وتفعيل إشعارات التحديث التلقائي",
+    "releaseNotes": "تحديث أمني شامل: تشفير وتعمية الأكواد، حماية التطبيق ضد التعديل والنسخ المزيفة، وتحسين الأداء العام",
     "downloadUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk"
   },
   "aiTranslation": {
