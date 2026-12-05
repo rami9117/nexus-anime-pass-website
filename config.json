@@ -1,6 +1,6 @@
 {
   "sources": {
-    "anikoto": "https://anikototv.to",
+    "anikoto": "https://anikoto.cz",
     "anipub": "https://anipub.xyz",
     "witanime": "https://witanime.net",
     "animelek": "https://animelek.top"
@@ -18,11 +18,11 @@
   },
   "appUpdate": {
     "minVersion": "1.0",
-    "latestVersion": "1.2.2",
+    "latestVersion": "1.2.3",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
-    "message": "إضافة الترجمة التلقائية المجانية لملخص قصة الأنمي إلى العربية مع إمكانية التبديل للنص الأصلي",
+    "message": "تحسين الاتصال بمصدر Anikoto وإضافة انتقال محدود بين سيرفرات الحلقة عند فشل التشغيل مع توضيح أخطاء مطابقة المواسم",
     "forceUpdate": true,
-    "releaseNotes": "إضافة الترجمة التلقائية المجانية لملخص قصة الأنمي إلى العربية مع إمكانية التبديل للنص الأصلي",
+    "releaseNotes": "تحسين الاتصال بمصدر Anikoto وإضافة انتقال محدود بين سيرفرات الحلقة عند فشل التشغيل مع توضيح أخطاء مطابقة المواسم",
     "downloadUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk"
   },
   "aiTranslation": {
