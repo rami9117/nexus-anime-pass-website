@@ -18,11 +18,11 @@
   },
   "appUpdate": {
     "minVersion": "1.0",
-    "latestVersion": "1.2.3",
+    "latestVersion": "1.2.4",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
-    "message": "تحسين الاتصال بمصدر Anikoto وإضافة انتقال محدود بين سيرفرات الحلقة عند فشل التشغيل مع توضيح أخطاء مطابقة المواسم",
+    "message": "تحسين مطابقة مواسم الأنمي الصيني وإبطال الربط القديم وإعادة البحث عن ربط مثبت مع الحفاظ على هوية الموسم والحلقة",
     "forceUpdate": true,
-    "releaseNotes": "تحسين الاتصال بمصدر Anikoto وإضافة انتقال محدود بين سيرفرات الحلقة عند فشل التشغيل مع توضيح أخطاء مطابقة المواسم",
+    "releaseNotes": "تحسين مطابقة مواسم الأنمي الصيني وإبطال الربط القديم وإعادة البحث عن ربط مثبت مع الحفاظ على هوية الموسم والحلقة",
     "downloadUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk"
   },
   "aiTranslation": {
