@@ -18,11 +18,11 @@
   },
   "appUpdate": {
     "minVersion": "1.0",
-    "latestVersion": "1.2.4",
+    "latestVersion": "1.2.5",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
-    "message": "تحسين مطابقة مواسم الأنمي الصيني وإبطال الربط القديم وإعادة البحث عن ربط مثبت مع الحفاظ على هوية الموسم والحلقة",
+    "message": "تحسين استخراج ترجمة ميراي واختيار ملف الحلقة من الأرشيف",
     "forceUpdate": true,
-    "releaseNotes": "تحسين مطابقة مواسم الأنمي الصيني وإبطال الربط القديم وإعادة البحث عن ربط مثبت مع الحفاظ على هوية الموسم والحلقة",
+    "releaseNotes": "إصلاح استخراج ترجمات Mirai من أرشيفات الحلقات واختيار الحلقة المطلوبة بدقة",
     "downloadUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk"
   },
   "aiTranslation": {
