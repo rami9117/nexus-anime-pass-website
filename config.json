@@ -18,11 +18,11 @@
   },
   "appUpdate": {
     "minVersion": "1.0",
-    "latestVersion": "1.2.6",
+    "latestVersion": "1.2.7",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
-    "message": "إضافة مواعيد بث الحلقات الأسبوعية والتذكيرات المحلية",
+    "message": "يتوفر تحديث جديد للتطبيق",
     "forceUpdate": true,
-    "releaseNotes": "إضافة جدول بث أسبوعي حسب توقيت الجهاز وتنبيهات محلية للحلقات القادمة",
+    "releaseNotes": "تحسين مطابقة أسماء الأنمي والمواسم والانتقال التلقائي بين مصادر البث",
     "downloadUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk"
   },
   "aiTranslation": {
