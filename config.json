@@ -18,11 +18,11 @@
   },
   "appUpdate": {
     "minVersion": "1.0",
-    "latestVersion": "1.2.8",
+    "latestVersion": "1.2.9",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
     "message": "يتوفر تحديث جديد للتطبيق",
     "forceUpdate": true,
-    "releaseNotes": "تحسين إخفاء الأعمال غير المتاحة وتسريع حل مصادر البث",
+    "releaseNotes": "تحديث نموذج Gemini وإضافة التبديل التلقائي بين النماذج عند تعذر العثور عليها",
     "downloadUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk"
   },
   "aiTranslation": {
