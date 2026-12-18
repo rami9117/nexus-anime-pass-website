@@ -18,11 +18,11 @@
   },
   "appUpdate": {
     "minVersion": "1.0",
-    "latestVersion": "1.2.5",
+    "latestVersion": "1.2.6",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
-    "message": "تحسين استخراج ترجمة ميراي واختيار ملف الحلقة من الأرشيف",
+    "message": "إضافة مواعيد بث الحلقات الأسبوعية والتذكيرات المحلية",
     "forceUpdate": true,
-    "releaseNotes": "إصلاح استخراج ترجمات Mirai من أرشيفات الحلقات واختيار الحلقة المطلوبة بدقة",
+    "releaseNotes": "إضافة جدول بث أسبوعي حسب توقيت الجهاز وتنبيهات محلية للحلقات القادمة",
     "downloadUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk"
   },
   "aiTranslation": {
