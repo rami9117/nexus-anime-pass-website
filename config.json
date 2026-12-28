@@ -18,7 +18,7 @@
   },
   "appUpdate": {
     "minVersion": "1.0",
-    "latestVersion": "1.4.0",
+    "latestVersion": "1.4.1",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
     "message": "يتوفر تحديث جديد للتطبيق",
     "forceUpdate": true,
