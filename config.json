@@ -18,11 +18,11 @@
   },
   "appUpdate": {
     "minVersion": "1.0",
-    "latestVersion": "1.4.1",
+    "latestVersion": "1.4.2",
     "updateUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk",
     "message": "يتوفر تحديث جديد للتطبيق",
     "forceUpdate": true,
-    "releaseNotes": "تحسين مطابقة مواسم الأنمي وترقيم الحلقات وإضافة اختيار المصدر يدوياً وحفظه",
+    "releaseNotes": "إصلاح ظهور ترجمة ميراي العربية على أندرويد وتحسين مطابقة مواسم الأنمي وترقيم الحلقات",
     "downloadUrl": "https://rami9117.github.io/nexus-anime-pass-website/downloads/NexusAnimePass-v1.0-release.apk"
   },
   "aiTranslation": {
